@@ -256,6 +256,7 @@ header {
 
 .header__img--wrapper {
   padding: 20px;
+  z-index: 2;
 }
 
 
